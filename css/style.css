@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+:root{--p:#7047EB;--g:#20C997;--b:#318CE7;--d:#171329;--bg:radial-gradient(circle at 15% 10%,#7047eb66,transparent 45%),radial-gradient(circle at 85% 90%,#20c99744,transparent 45%)}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;font-family:system-ui,"Segoe UI",sans-serif;color:#fff;background:var(--d);background-image:url(../assets/backgrounds/bg-inicio.jpg),var(--bg);background-size:cover;background-attachment:fixed}
+body[data-s=quiz]{background-image:url(../assets/backgrounds/bg-quiz.jpg),var(--bg)}
+body[data-s=result],body[data-s=review]{background-image:url(../assets/backgrounds/bg-resultado.jpg),var(--bg)}
+body[data-s=ranking]{background-image:url(../assets/backgrounds/bg-ranking.jpg),var(--bg)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle,#fff3 2px,transparent 3px) 0 0/48px 48px;animation:drift 30s linear infinite}
+@keyframes drift{to{background-position:48px 96px}}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+main{position:relative;max-width:760px;margin:auto;padding:28px 16px;text-align:center}
+.screen{display:none}.screen.active{display:block;animation:in .4s}
+.brand{display:flex;align-items:center;justify-content:center;gap:12px}.logo{height:64px}
+h1{font-size:clamp(2.2rem,8vw,3.6rem);margin:0;letter-spacing:3px}h1 span{color:var(--g)}
+.stats{color:var(--g);font-weight:700}.warn,.note{color:#ffd166;font-size:.9rem}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:14px 22px;margin:6px;color:#fff;background:linear-gradient(135deg,var(--p),var(--b));cursor:pointer;transition:.2s}
+button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 20px #7047eb99}button:disabled{opacity:.45;cursor:not-allowed}
+.alt{background:#ffffff26}.icon{position:fixed;top:10px;right:10px;z-index:5;padding:8px 12px;margin:0}
+.btns{display:flex;flex-wrap:wrap;justify-content:center}
+.cfg{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:18px;font-size:.95rem}select{padding:6px;border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:16px 0}.grid button{margin:0}
+.theme{display:flex;flex-direction:column;align-items:center;gap:6px}.theme img{height:56px}.theme small{font-weight:400}
+.wheelbox{position:relative;display:inline-block}#wheel{width:min(100%,340px);height:auto}
+.wheelbox::before{content:"";position:absolute;top:-4px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:26px solid #fff;z-index:2}
+.ticon{height:64px;animation:pop .5s}
+.top{display:flex;justify-content:space-between;font-weight:700}
+.prog{height:10px;background:#fff2;border-radius:9px;overflow:hidden;margin:8px 0}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--b));transition:width .8s}
+.qimg{margin:10px 0}.qimg img{max-width:100%;max-height:260px;border-radius:12px}.noimg{padding:30px;border:2px dashed #fff5;border-radius:12px;color:#ffd166}
+h3{font-size:1.2rem}
+.opt{display:block;width:100%;text-align:left;background:#ffffff14;border:2px solid #fff3;margin:8px 0}.opt:disabled{opacity:.9}
+.opt.sel{border-color:var(--b);background:#318ce744}.opt.right{background:#20c99755;border-color:var(--g)}.opt.wrong{background:#e5484d55;border-color:#e5484d}
+.ok{color:var(--g)}.bad{color:#ff7b7f}#fb{font-weight:700}.exp{background:#fff1;border-radius:10px;padding:8px;font-size:.95rem}.exp:empty{display:none}
+.score{font-size:clamp(3rem,15vw,5rem);font-weight:800;color:var(--g);animation:pop .7s}
+.save{display:flex;flex-wrap:wrap;justify-content:center;margin:12px 0}#pname{padding:12px;border-radius:10px;border:0;margin:6px}
+.rv{text-align:left;background:#ffffff12;border-left:5px solid;border-radius:10px;padding:12px;margin:12px 0}.rv.ok{border-color:var(--g)}.rv.bad{border-color:#e5484d}.rv .qimg{text-align:center}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{padding:8px;border-bottom:1px solid #fff2;font-size:.9rem}
+.qimg:empty{display:none}
