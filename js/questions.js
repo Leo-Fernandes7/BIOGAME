@@ -3,12 +3,12 @@ const THEMES=[
 {name:"Aminoácidos",icon:"icon-aminoacidos.png"},
 {name:"Proteínas",icon:"icon-proteinas.png"},
 {name:"Enzimas",icon:"icon-enzimas.png"},
-{name:"Dig. de proteínas",icon:"icon-digestao-proteinas.png"},
+{name:"Digestão de proteínas",short:"Dig. de proteínas",icon:"icon-digestao-proteinas.png"},
 {name:"Carboidratos",icon:"icon-carboidratos.png"},
-{name:"Dig. de carboidratos",icon:"icon-digestao-carboidratos.png"},
+{name:"Digestão de carboidratos",short:"Dig. de carboidratos",icon:"icon-digestao-carboidratos.png"},
 {name:"Vitaminas",icon:"icon-vitaminas.png"},
 {name:"Lipídios",icon:"icon-lipidios.png"},
-{name:"Dig. de lipídios",icon:"icon-digestao-lipidios.png"},
+{name:"Digestão de lipídios",short:"Dig. de lipídios",icon:"icon-digestao-lipidios.png"},
 {name:"Membranas celulares",icon:"icon-membranas-celulares.png"},
 {name:"Nucleotídeos",icon:"icon-nucleotideos.png"}
 ];
